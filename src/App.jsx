@@ -1,7 +1,7 @@
 import React from 'react';
 import {
   AlertCircle, AlertTriangle, Cloud, FileCheck, HardDrive,
-  Lock, Printer, RefreshCw, Save
+  Lock, Printer, RefreshCw, Save, X
 } from "lucide-react";
 // ─── AppComponents: all utilities + sub-components ──────────────────────────
 import {
