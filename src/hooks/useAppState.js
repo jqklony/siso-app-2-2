@@ -2637,7 +2637,7 @@ JSON REQUERIDO (sin markdown, sin texto adicional):
               : {}),
           };
           const nuevosCaja = [...cajaMovimientos, autoMov];
-          saveCaja(nuevosCaja);
+          saveCajaDebounced(nuevosCaja);
         } catch (_autoErr) {
           console.warn("[PASO3] Auto-billing error:", _autoErr);
         }
